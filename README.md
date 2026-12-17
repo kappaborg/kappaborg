@@ -1,169 +1,81 @@
-<!-- Header -->
-<div align="right">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=kappaborg.kappaborg&left_color=1a1b26&right_color=7aa2f7&style=flat-square" alt="visitor count"/> 
-</div>
-
-<!-- Dynamic Typing Animation -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=7aa2f7&vCenter=true&width=550&lines=Hi+there%2C+This+is+Ozan+%F0%9F%91%8B%F0%9F%8F%BC%3BFull-Stack+Developer%3BPassionate+about+building+cool+apps%3BAlways+learning+new+technologies!" alt="Typing SVG" />
-  </a>
-</div>
-
-<!-- Centered Introduction Text -->
-<div align="center">
-  <em>🚀 Exploring the world of software development, one line of code at a time. 🚀</em> <br>
-  <em>Your neighbourhood developer, creating solutions and learning continuously.</em>
-</div>
-
----
-
-# 📊 GitHub Stats & Activity:
-
-<!-- Trying a 2-column layout for Stats & Top Langs -->
-<table align="center" width="90%" style="border: none; border-collapse: collapse; background-color: transparent;">
-  <tr style="border: none;">
-    <td width="50%" align="center" style="border: none; padding: 5px;">
-      <a href="https://github.com/kappaborg/github-readme-stats">
-        <img src="https://github-readme-stats.vercel.app/api?username=kappaborg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="kappaborg's GitHub stats" /> 
-      </a>
-    </td>
-    <td width="50%" align="center" style="border: none; padding: 5px;">
-      <a href="https://github.com/kappaborg/github-readme-stats">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kappaborg&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&include_animations=true" alt="Top Langs" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<!-- Activity Graph (Full Width) -->
-<p align="center">
-  <a href="https://github.com/kappaborg"> 
-    <img width="90%" alt="kappaborg's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kappaborg&theme=tokyo_night&hide_border=true&area=true" /> 
-  </a>
-</p>
-
-<!-- Trophies and Repo Badge Centered Below -->
-<p align="center"> 
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=kappaborg&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies"/>
-  </a> 
-</p>
-<p align="center">
-  <a href="https://github.com/kappaborg?tab=repositories" target="_blank"> 
-    <!-- Changed color back to theme blue -->
-    <img alt="Public Repositories" src="https://img.shields.io/github/repositories/kappaborg?style=flat-square&logo=github&logoColor=white&label=Public%20Repos&color=7aa2f7"> 
-  </a>
-</p>
-
----
-
-# 🚀 My Projects:
-<p align="center"> 
-  <em>Here are a couple of projects I've built:</em>
-</p>
-<table align="center" width="80%"> 
-  <tr>
-    <td align="center" width="50%" style="padding: 15px;"> 
-      <a href="https://bosnian-translation.vercel.app/" target="_blank">
-        <img src="https://img.icons8.com/fluency/48/translation.png" width="48" height="48" alt="Translate Icon"/>
-        <br />
-        <b>Bosnian Translation App</b>
-      </a>
-      <br />
-      <sub style="font-size: 0.85em; color: #aaa;">A simple web app for translations.</sub>
-    </td>
-    <td align="center" width="50%" style="padding: 15px;"> 
-      <a href="https://ip-location-mapper.vercel.app/" target="_blank">
-        <img src="https://img.icons8.com/fluency/48/map-marker.png" width="48" height="48" alt="Map Icon"/>
-        <br />
-        <b>IP Location Mapper</b>
-      </a>
-      <br />
-      <sub style="font-size: 0.85em; color: #aaa;">An app to visualize IP address locations.</sub>
-    </td>
-  </tr>
-</table>
-<p align="center">
-  <em>You can find more of my work in the repositories below!</em>
-</p>
-
----
-
-# 💻 Tech Stack:
-<p align="center">Bringing ideas to life with a versatile set of tools and technologies.</p> 
-
-<!-- Simplified Tech Stack Table -->
-<table align="center" width="90%" style="border: none; border-collapse: collapse;"> 
-  <tr style="border: none;">
-    <td align="center" valign="top" width="50%" style="border: none; padding: 15px;"> 
-      <h3>Languages</h3>
-      <p align="center">
-        <!-- Language Icons -->
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a>
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42" /></a>
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="42" height="42" /></a>
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="42" height="42" /></a>
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="42" height="42" /></a>
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="42" height="42" /></a>
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="42" height="42" /></a>
-      </p>
-    </td>
-    <td align="center" valign="top" width="50%" style="border: none; padding: 15px;">
-      <h3>Frontend</h3>
-      <p align="center">
-        <!-- Frontend Icons -->
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="42" height="42" /></a>
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="42" height="42" /></a>
-        <a target="_blank" href="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" style="display: inline-block; margin: 5px;"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="42" height="42" /></a>
-        <!-- Add React/Vue/Angular etc. if used -->
-      </p>
-    </td>
-  </tr>
-  <tr style="border: none;">
-    <td align="center" valign="top" width="50%" style="border: none; padding: 15px;">
-      <h3>Backend & Mobile</h3>
-       <p align="center">
-        <!-- Backend & Mobile Icons -->
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="42" height="42" /></a>
-        <a target="_blank" href="https://reactnative.dev/img/header_logo.svg" style="display: inline-block; margin: 5px;"><img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="42" height="42" /></a>
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="42" height="42" /></a>
-        <!-- Add Django/Flask/Express etc. if used -->
-      </p>
-    </td>
-    <td align="center" valign="top" width="50%" style="border: none; padding: 15px;">
-      <h3>Tools & Others</h3>
-      <p align="center">
-        <!-- Tools & Others Icons -->
-        <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" style="display: inline-block; margin: 5px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="42" height="42" /></a>
-        <a target="_blank" href="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" style="display: inline-block; margin: 5px;"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="42" height="42" /></a>
-        <!-- Add Git, Docker, Cloud Providers etc. if used -->
-      </p>
-    </td>
-  </tr>
-</table>
-<p align="center"><em>(Check out my <a href="https://github.com/kappaborg?tab=repositories" target="_blank">repositories</a> to see them in action!)</em></p>
-
----
-
-# 🤝 Connect with Me:
-<p align="center"> 
-  <a href="https://instagram.com/kappasutra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kappasutra" height="30" width="40" /></a>
-  <!-- Add other social links here -->
-</p>
-
----
-
-## ❤️ Support Me
-<p align="center"> 
-  <a href="https://buymeacoffee.com/kappasutra" target="_blank"> 
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="160" alt="buymeacoffee" />
-  </a>
-</p>
-
-<!-- GitHub Snake -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kappaborg/kappaborg/output/github-snake-dark.svg" /> 
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kappaborg/kappaborg/output/github-snake.svg" /> 
-  <img alt="github-snake" src="https://raw.githubusercontent.com/kappaborg/kappaborg/output/github-snake.svg" /> 
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="İsmet Ozan Karabinar. Software engineer working on computer vision, ML systems and full-stack products. Sarajevo, Bosnia and Herzegovina.">
 </picture>
+
+I build software that has to hold up outside the demo: traffic cameras that decide signal timings, receipt scanners that read a dozen scripts, study tools that cite their sources. Most of my work sits where machine learning meets a real product, and I care a lot about measuring things honestly. That means lineage-aware splits, controls that can prove me wrong, and reporting the numbers that didn't work out.
+
+I study Software Engineering at the International University of Sarajevo. My research on deepfake detection for South Slavic languages, **OGLEDALO**, was presented on the Research Stage of the Kiss the Future AI Summit 2026 in Sarajevo.
+
+## Selected work
+
+<!-- projects:start -->
+### Research & applied ML
+
+<p>
+<a href="https://kappaborg.github.io/ogledalo-site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ogledalo-dark.svg"><img src="assets/cards/ogledalo-light.svg" width="49%" alt="OGLEDALO: South Slavic video deepfake benchmark. A probe on a detector's frozen features hits 0.962; its head: 0.486."></picture></a>
+<a href="https://github.com/kappaborg/ATMS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/atms-dark.svg"><img src="assets/cards/atms-light.svg" width="49%" alt="ATMS: Adaptive traffic management: live cameras, on-device detection, explainable signal timing, safety evidence."></picture></a>
+</p>
+<p>
+<a href="https://github.com/kappaborg/amr-resistance-predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/reading-resistance-dark.svg"><img src="assets/cards/reading-resistance-light.svg" width="49%" alt="Reading Resistance: Predicts antibiotic resistance from bacterial genomes, validated on unseen lineages and explained with SHAP."></picture></a>
+<a href="https://github.com/kappaborg/NetNou"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/netnou-dark.svg"><img src="assets/cards/netnou-light.svg" width="49%" alt="NetNou: Attendance and engagement from live video, with a neural network written from scratch in NumPy."></picture></a>
+</p>
+
+### Products
+
+<p>
+<a href="https://study-forge-web.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/studyforge-dark.svg"><img src="assets/cards/studyforge-light.svg" width="49%" alt="StudyForge: Turns course material into cited tutoring, flashcards, quizzes and a knowledge graph. Free for students."></picture></a>
+<a href="https://ocr-bills.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/extasy-dark.svg"><img src="assets/cards/extasy-light.svg" width="49%" alt="ExTaSy: Receipt OCR and expense tracking on web and mobile. Handles ~40 currencies and a dozen writing systems."></picture></a>
+</p>
+<p>
+<a href="https://github.com/kappaborg/tutoringApp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/picture-book-dark.svg"><img src="assets/cards/picture-book-light.svg" width="49%" alt="Picture Book: Offline tap-to-read books for kids on five platforms, with an on-device neural voice and dictionary."></picture></a>
+<a href="https://toeic-master-pro.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/toeic-dark.svg"><img src="assets/cards/toeic-light.svg" width="49%" alt="TOEIC Master Pro: TOEIC prep: vocabulary, reading, grammar, full test simulation and a dashboard for teachers."></picture></a>
+</p>
+
+### Systems
+
+<p>
+<a href="https://github.com/kappaborg/Task-Manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/task-manager-dark.svg"><img src="assets/cards/task-manager-light.svg" width="49%" alt="Task-Manager: Process manager and task scheduler for Unix: process tree, priorities, batch operations, all in C."></picture></a>
+<a href="https://github.com/kappaborg/HIJACK-Audio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hijack-audio-dark.svg"><img src="assets/cards/hijack-audio-light.svg" width="49%" alt="HIJACK Audio: macOS app that routes any audio input to any output, with several routes running at once."></picture></a>
+</p>
+<!-- projects:end -->
+
+<sub>Also on here: a [memory-aware quantum circuit compiler](https://github.com/kappaborg/quantum-memory-compiler), a [real-time translator](https://github.com/kappaborg/Simultane-Translate), a [frame splitter](https://github.com/kappaborg/FrameSplitter), a [task manager in x86 assembly](https://github.com/kappaborg/Task-Manager--Assembly-) and a few [browser extensions](https://github.com/kappaborg/CSS-Disable-Extractor).</sub>
+
+## Recently pushed
+
+<!-- recent:start -->
+| Repository | What it is | Language | Last push |
+|---|---|---|---|
+| [`ius-fall-2026-study-pack`](https://github.com/kappaborg/ius-fall-2026-study-pack) | Study site for my Fall 2026 courses: notes, quizzes and exam prep | HTML | 26 Nov 2026 |
+| [`amr-resistance-predictor`](https://github.com/kappaborg/amr-resistance-predictor) | Interpretable ML predictor of antibiotic resistance from bacterial genomes | Python | 22 Aug 2026 |
+| [`ogledalo-site`](https://github.com/kappaborg/ogledalo-site) | Project site for OGLEDALO, a South Slavic video deepfake benchmark | HTML | 19 Aug 2026 |
+| [`ATMS`](https://github.com/kappaborg/ATMS) | Adaptive traffic management: camera detection to explainable signal timing | Python | 18 Jul 2026 |
+| [`tutoringApp`](https://github.com/kappaborg/tutoringApp) | Offline tap-to-read picture books for kids, on five platforms | Dart | 17 Jul 2026 |
+| [`toeic-master-pro`](https://github.com/kappaborg/toeic-master-pro) | Complete TOEIC Test Preparation Platform | JavaScript | 17 Jul 2026 |
+<!-- recent:end -->
+
+## Toolbox
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python, TypeScript, Swift, Dart, C, SQL, Java |
+| **ML & vision** | PyTorch, scikit-learn, OpenCV, ONNX Runtime, JAX, SHAP |
+| **Product** | Next.js, React, Svelte, Tauri, Flutter, Tailwind |
+| **Backend & data** | FastAPI, Flask, PostgreSQL + pgvector, Redis, Supabase |
+| **Infra** | Docker, GitHub Actions, Vercel, Linux / macOS |
+
+Code share by language across my public repositories (markup and notebooks left out):
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" width="100%" alt="Language breakdown across my public repositories">
+</picture>
+
+## Get in touch
+
+Email [ozansmet@gmail.com](mailto:ozansmet@gmail.com) for research, collaboration or work. Bug reports and pull requests on any repo here are welcome.
+
+<!-- updated:start -->
+<sub>Repository table and language chart rebuilt daily by a GitHub Action · last run 17 Dec 2026</sub>
+<!-- updated:end -->

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-label="Picture Book: Offline tap-to-read books for kids on five platforms, with an on-device neural voice and dictionary.">
+<title>Picture Book: Offline tap-to-read books for kids on five platforms, with an on-device neural voice and dictionary.</title>
+
+<rect x="0.5" y="0.5" width="479" height="149" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="0.5" y="18" width="3" height="22" fill="#c4441f"/>
+<text x="20" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328">Picture Book</text>
+<text x="460" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#818b98">↗</text>
+<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e">Offline tap-to-read books for kids on five platforms,</text>
+<text x="20" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e">with an on-device neural voice and dictionary.</text>
+<rect x="20" y="110" width="64" height="22" rx="11" fill="none" stroke="#d1d9e0"/><text x="52" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">Flutter</text>
+<rect x="90" y="110" width="44" height="22" rx="11" fill="none" stroke="#d1d9e0"/><text x="112" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">ONNX</text>
+<rect x="140" y="110" width="57" height="22" rx="11" fill="none" stroke="#d1d9e0"/><text x="168.5" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">SQLite</text>
+
+</svg>

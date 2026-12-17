@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-label="ExTaSy: Receipt OCR and expense tracking on web and mobile. Handles ~40 currencies and a dozen writing systems.">
+<title>ExTaSy: Receipt OCR and expense tracking on web and mobile. Handles ~40 currencies and a dozen writing systems.</title>
+
+<rect x="0.5" y="0.5" width="479" height="149" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="0.5" y="18" width="3" height="22" fill="#c4441f"/>
+<text x="20" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328">ExTaSy</text>
+<rect x="404" y="18" width="56" height="20" rx="10" fill="rgba(196,68,31,0.10)"/>
+<text x="432" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#c4441f">● live</text>
+<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e">Receipt OCR and expense tracking on web and mobile.</text>
+<text x="20" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e">Handles ~40 currencies and a dozen writing systems.</text>
+<rect x="20" y="110" width="64" height="22" rx="11" fill="none" stroke="#d1d9e0"/><text x="52" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">FastAPI</text>
+<rect x="90" y="110" width="64" height="22" rx="11" fill="none" stroke="#d1d9e0"/><text x="122" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">Next.js</text>
+<rect x="160" y="110" width="64" height="22" rx="11" fill="none" stroke="#d1d9e0"/><text x="192" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#59636e">Flutter</text>
+
+</svg>

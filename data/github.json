@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-12-17",
+  "languages": {
+    "HTML": 11384146,
+    "JavaScript": 1314692,
+    "Python": 4045420,
+    "Makefile": 15786,
+    "Svelte": 124132,
+    "TypeScript": 3732482,
+    "Shell": 35293,
+    "Dockerfile": 22282,
+    "CSS": 239711,
+    "Rust": 762,
+    "Dart": 701392,
+    "C++": 46396,
+    "Swift": 68271,
+    "CMake": 30534,
+    "Ruby": 5451,
+    "C": 125771,
+    "Kotlin": 262,
+    "Objective-C": 76,
+    "PLpgSQL": 37164,
+    "Go Template": 1366,
+    "Procfile": 30,
+    "Assembly": 31935,
+    "Batchfile": 2369,
+    "PHP": 6224
+  },
+  "recent": [
+    {
+      "name": "ius-fall-2026-study-pack",
+      "url": "https://github.com/kappaborg/ius-fall-2026-study-pack",
+      "description": "Study site for my Fall 2026 courses: notes, quizzes and exam prep",
+      "language": "HTML",
+      "pushedAt": "2026-11-26"
+    },
+    {
+      "name": "amr-resistance-predictor",
+      "url": "https://github.com/kappaborg/amr-resistance-predictor",
+      "description": "Interpretable ML predictor of antibiotic resistance from bacterial genomes — lineage-aware validation, per-drug clinical error rates (VME/ME), honest rules baseline, SHAP interpretation, 8-organism Streamlit demo.",
+      "language": "Python",
+      "pushedAt": "2026-08-22"
+    },
+    {
+      "name": "ogledalo-site",
+      "url": "https://github.com/kappaborg/ogledalo-site",
+      "description": "Project site for OGLEDALO, a South Slavic video deepfake benchmark",
+      "language": "HTML",
+      "pushedAt": "2026-08-19"
+    },
+    {
+      "name": "ATMS",
+      "url": "https://github.com/kappaborg/ATMS",
+      "description": "Adaptive traffic management: camera detection to explainable signal timing",
+      "language": "Python",
+      "pushedAt": "2026-07-18"
+    },
+    {
+      "name": "tutoringApp",
+      "url": "https://github.com/kappaborg/tutoringApp",
+      "description": "Offline tap-to-read picture books for kids, on five platforms",
+      "language": "Dart",
+      "pushedAt": "2026-07-17"
+    },
+    {
+      "name": "toeic-master-pro",
+      "url": "https://github.com/kappaborg/toeic-master-pro",
+      "description": "Complete TOEIC Test Preparation Platform - Professional ESL Learning Application with vocabulary, reading, grammar, test simulation, and admin dashboard",
+      "language": "JavaScript",
+      "pushedAt": "2026-07-17"
+    }
+  ],
+  "publicRepos": 40
+}
