@@ -11,8 +11,8 @@ export const groups = [
         url: 'https://apps.apple.com/ba/app/socialxchangee/id6764408128',
         badge: 'live',
         lines: [
-          'Campus app for IUS students: marketplace, lost and',
-          'found, group orders. On the App Store; Android next.',
+          'All-in-one campus app for university students:',
+          'marketplace, lost and found, orders from abroad.',
         ],
         tags: ['Swift', 'Supabase', 'Azure AD'],
       },

@@ -26,6 +26,7 @@ const THEMES = {
     accent: '#ff7b54',
     accentSoft: 'rgba(255,123,84,0.14)',
     dot: '#3d444d',
+    scene: { panel: '#0d1117', road: '#1c2128', marking: '#6e7681', vehicle: '#3d444d', glass: '#0d1117', housing: '#262c36', red: '#f85149', amber: '#d29922', green: '#3fb950' },
   },
   light: {
     ink: '#1f2328',
@@ -36,6 +37,7 @@ const THEMES = {
     accent: '#c4441f',
     accentSoft: 'rgba(196,68,31,0.10)',
     dot: '#d1d9e0',
+    scene: { panel: '#ffffff', road: '#eaeef2', marking: '#afb8c1', vehicle: '#8c959f', glass: '#ffffff', housing: '#424a53', red: '#cf222e', amber: '#bf8700', green: '#1a7f37' },
   },
 };
 
@@ -59,54 +61,119 @@ function header(t) {
   const W = 1000;
   const H = 280;
 
-  // Dot field on the right, with a "detection box" sweeping across it.
-  const dots = [];
-  const gx0 = 640, gy0 = 44, step = 16, cols = 21, rows = 12;
-  for (let r = 0; r < rows; r++) {
-    for (let c = 0; c < cols; c++) {
-      // Fade the field toward its left edge so it never collides with the name.
-      const o = Math.min(1, 0.15 + c / (cols * 0.55));
-      dots.push(`<circle cx="${gx0 + c * step}" cy="${gy0 + r * step}" r="1.6" fill="${t.dot}" opacity="${o.toFixed(2)}"/>`);
-    }
-  }
+  // Right side: a stylised traffic-camera feed (the ATMS / computer-vision work),
+  // with vehicles and a pedestrian moving through and being "detected".
+  const X0 = 588, Y0 = 22, PW = 384, PH = 236;
+  const ROAD_TOP = 112, ROAD_BOT = 200, HUD = Y0 + PH - 32;
+  const s = t.scene;
 
-  const box = (x, y, w, h) => {
-    const k = 12; // corner length
-    return [
+  const corners = (x, y, w, h, k = 7) =>
+    [
       `M${x},${y + k}V${y}H${x + k}`,
       `M${x + w - k},${y}H${x + w}V${y + k}`,
       `M${x + w},${y + h - k}V${y + h}H${x + w - k}`,
       `M${x + k},${y + h}H${x}V${y + h - k}`,
     ].join(' ');
+
+  const tag = (label, x, y) => {
+    const w = Math.round(label.length * 6.3 + 8);
+    return `<rect x="${x}" y="${y}" width="${w}" height="14" rx="2" fill="${t.accent}"/>` +
+      `<text x="${x + 4}" y="${y + 10.5}" font-family="${MONO}" font-size="9.5" fill="${s.panel}">${label}</text>`;
   };
+
+  const shapes = {
+    car: (w = 46, h = 22) => ({ w, h, svg:
+      `<rect width="${w}" height="${h}" rx="6" fill="${s.vehicle}"/>` +
+      `<rect x="${w * 0.28}" y="4" width="${w * 0.44}" height="${h - 8}" rx="3" fill="${s.glass}"/>` }),
+    bus: (w = 84, h = 24) => ({ w, h, svg:
+      `<rect width="${w}" height="${h}" rx="4" fill="${s.vehicle}"/>` +
+      [0, 1, 2, 3, 4].map((i) => `<rect x="${8 + i * 15}" y="5" width="10" height="${h - 10}" rx="2" fill="${s.glass}"/>`).join('') }),
+    truck: (w = 66, h = 24) => ({ w, h, svg:
+      `<rect width="${w - 18}" height="${h}" rx="3" fill="${s.vehicle}"/>` +
+      `<rect x="${w - 16}" y="2" width="16" height="${h - 4}" rx="4" fill="${s.vehicle}"/>` +
+      `<rect x="${w - 10}" y="6" width="6" height="${h - 12}" rx="1" fill="${s.glass}"/>` }),
+    person: () => ({ w: 12, h: 24, svg:
+      `<circle cx="6" cy="4" r="4" fill="${s.vehicle}"/>` +
+      `<rect x="2" y="9" width="8" height="15" rx="3" fill="${s.vehicle}"/>` }),
+  };
+
+  // Each mover sits at a sensible resting x (used when motion is reduced) and
+  // animates from just off the left/right edge to just off the other edge.
+  const movers = [
+    { kind: 'car', label: 'car 0.94', y: 122, x: 640, dir: 1, dur: 8, delay: 0 },
+    { kind: 'truck', label: 'truck 0.89', y: 120, x: 820, dir: 1, dur: 8, delay: -4 },
+    { kind: 'bus', label: 'bus 0.91', y: 166, x: 700, dir: -1, dur: 11, delay: -2 },
+    { kind: 'car', label: 'car 0.97', y: 168, x: 880, dir: -1, dur: 11, delay: -7.5 },
+    { kind: 'person', label: 'person 0.92', y: 72, x: 760, dir: 1, dur: 16, delay: -6 },
+  ];
+  const css = [];
+  const groups = movers.map((m, i) => {
+    const sh = shapes[m.kind]();
+    const left = X0 - sh.w - 30 - m.x;  // offset that puts it off the left edge
+    const right = X0 + PW + 30 - m.x;   // offset that puts it off the right edge
+    const [from, to] = m.dir > 0 ? [left, right] : [right, left];
+    css.push(`.m${i}{animation:m${i} ${m.dur}s linear ${m.delay}s infinite}` +
+      `@keyframes m${i}{from{transform:translateX(${from}px)}to{transform:translateX(${to}px)}}`);
+    return `<g transform="translate(${m.x},${m.y})"><g class="m${i} mv">${sh.svg}` +
+      `<rect x="-5" y="-5" width="${sh.w + 10}" height="${sh.h + 10}" fill="${t.accentSoft}"/>` +
+      `<path d="${corners(-5, -5, sh.w + 10, sh.h + 10)}" fill="none" stroke="${t.accent}" stroke-width="1.6"/>` +
+      tag(m.label, -5, -21) + `</g></g>`;
+  });
+
+  const crosswalk = [];
+  for (let y = ROAD_TOP + 6; y < ROAD_BOT - 4; y += 12)
+    crosswalk.push(`<rect x="${X0 + PW - 70}" y="${y}" width="24" height="6" rx="1" fill="${s.marking}" opacity="0.55"/>`);
+
+  const LX = X0 + PW - 34; // traffic light x
+  const scene = `
+<clipPath id="feed"><rect x="${X0}" y="${Y0}" width="${PW}" height="${PH}" rx="10"/></clipPath>
+<g clip-path="url(#feed)">
+  <rect x="${X0}" y="${Y0}" width="${PW}" height="${PH}" fill="${s.panel}"/>
+  <rect x="${X0}" y="${ROAD_TOP}" width="${PW}" height="${ROAD_BOT - ROAD_TOP}" fill="${s.road}"/>
+  <line x1="${X0}" y1="${ROAD_TOP}" x2="${X0 + PW}" y2="${ROAD_TOP}" stroke="${s.marking}" stroke-width="1.5" opacity="0.6"/>
+  <line x1="${X0}" y1="${ROAD_BOT}" x2="${X0 + PW}" y2="${ROAD_BOT}" stroke="${s.marking}" stroke-width="1.5" opacity="0.6"/>
+  <line class="dash" x1="${X0 - 40}" y1="${(ROAD_TOP + ROAD_BOT) / 2}" x2="${X0 + PW + 40}" y2="${(ROAD_TOP + ROAD_BOT) / 2}" stroke="${s.marking}" stroke-width="2" stroke-dasharray="14 12" opacity="0.7"/>
+  ${crosswalk.join('')}
+  ${groups.join('\n  ')}
+  <rect x="${LX - 1}" y="70" width="2" height="${ROAD_TOP - 70}" fill="${s.vehicle}"/>
+  <rect x="${LX - 9}" y="${Y0 + 34}" width="18" height="42" rx="5" fill="${s.housing}"/>
+  <circle class="lr" cx="${LX}" cy="${Y0 + 45}" r="4.5" fill="${s.red}"/>
+  <circle class="la" cx="${LX}" cy="${Y0 + 55}" r="4.5" fill="${s.amber}"/>
+  <circle class="lg" cx="${LX}" cy="${Y0 + 65}" r="4.5" fill="${s.green}"/>
+  <rect x="${X0}" y="${Y0}" width="${PW}" height="26" fill="${s.panel}" opacity="0.92"/>
+  <line x1="${X0}" y1="${Y0 + 26}" x2="${X0 + PW}" y2="${Y0 + 26}" stroke="${t.line}"/>
+  <circle class="blink" cx="${X0 + 14}" cy="${Y0 + 13}" r="3.5" fill="${s.red}"/>
+  <text x="${X0 + 23}" y="${Y0 + 17}" font-family="${MONO}" font-size="10.5" fill="${t.ink2}">LIVE · CAM 03 · junction 7</text>
+  <text x="${X0 + PW - 12}" y="${Y0 + 17}" text-anchor="end" font-family="${MONO}" font-size="10.5" fill="${t.muted}">atms-vision · 24 fps</text>
+  <rect x="${X0}" y="${HUD}" width="${PW}" height="32" fill="${s.panel}"/>
+  <line x1="${X0}" y1="${HUD}" x2="${X0 + PW}" y2="${HUD}" stroke="${t.line}"/>
+  <text x="${X0 + 12}" y="${HUD + 20}" font-family="${MONO}" font-size="10.5" fill="${t.ink2}">tracks <tspan fill="${t.ink}">5</tspan>  ·  queue <tspan fill="${t.ink}">3</tspan>  ·  <tspan fill="${t.accent}">→ extend green +4s</tspan>  ·  11 ms</text>
+</g>
+<rect x="${X0 + 0.5}" y="${Y0 + 0.5}" width="${PW - 1}" height="${PH - 1}" rx="10" fill="none" stroke="${t.line}"/>
+`;
 
   const body = `
 <style>
-  .scan { animation: scan 9s cubic-bezier(.65,0,.35,1) infinite; }
   .blink { animation: blink 1.1s steps(1) infinite; }
-  @keyframes scan {
-    0%, 8%   { transform: translate(0px, 0px); }
-    30%, 40% { transform: translate(112px, 48px); }
-    62%, 72% { transform: translate(48px, 96px); }
-    92%,100% { transform: translate(0px, 0px); }
-  }
+  .dash { animation: dash 1.2s linear infinite; }
+  .lr { animation: lr 12s steps(1) infinite; }
+  .la { animation: la 12s steps(1) infinite; }
+  .lg { animation: lg 12s steps(1) infinite; }
   @keyframes blink { 50% { opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { .scan, .blink { animation: none; } }
+  @keyframes dash { to { stroke-dashoffset: -26; } }
+  @keyframes lr { 0% { opacity: 1; } 45% { opacity: .18; } }
+  @keyframes la { 0% { opacity: .18; } 90% { opacity: 1; } }
+  @keyframes lg { 0% { opacity: .18; } 45% { opacity: 1; } 90% { opacity: .18; } }
+  ${css.join('\n  ')}
+  @media (prefers-reduced-motion: reduce) { .blink, .dash, .lr, .la, .lg, .mv { animation: none; } .la, .lr { opacity: .18; } }
 </style>
 <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${t.surface}" stroke="${t.line}"/>
-${dots.join('\n')}
-<g class="scan">
-  <rect x="704" y="60" width="112" height="80" fill="${t.accentSoft}"/>
-  <path d="${box(704, 60, 112, 80)}" fill="none" stroke="${t.accent}" stroke-width="2"/>
-  <rect x="704" y="42" width="98" height="16" fill="${t.accent}"/>
-  <text x="709" y="54" font-family="${MONO}" font-size="11" fill="${t.surface}">signal 0.962</text>
-</g>
-
+${scene}
 <text x="40" y="58" font-family="${MONO}" font-size="13" fill="${t.muted}">~/kappaborg <tspan fill="${t.accent}">$</tspan> whoami<tspan class="blink" fill="${t.accent}">_</tspan></text>
 <text x="38" y="132" font-family="${SERIF}" font-size="54" font-weight="600" fill="${t.ink}" letter-spacing="-0.5">İsmet Ozan</text>
 <text x="38" y="190" font-family="${SERIF}" font-size="54" font-weight="600" fill="${t.ink}" letter-spacing="-0.5">Karabinar<tspan fill="${t.accent}">.</tspan></text>
 <text x="40" y="232" font-family="${SANS}" font-size="16" fill="${t.ink2}">Software engineer · computer vision, ML systems, full-stack products</text>
-<text x="40" y="256" font-family="${MONO}" font-size="12" fill="${t.muted}">Sarajevo, BiH · Software Engineering @ International University of Sarajevo</text>
+<text x="40" y="256" font-family="${MONO}" font-size="12" fill="${t.muted}">Sarajevo, BiH · Software Engineering @ IUS</text>
 `;
   return svg(W, H, body, 'İsmet Ozan Karabinar — software engineer');
 }

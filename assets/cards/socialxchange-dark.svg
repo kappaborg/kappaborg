@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-label="SocialXchange: Campus app for IUS students: marketplace, lost and found, group orders. On the App Store; Android next.">
-<title>SocialXchange: Campus app for IUS students: marketplace, lost and found, group orders. On the App Store; Android next.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-label="SocialXchange: All-in-one campus app for university students: marketplace, lost and found, orders from abroad.">
+<title>SocialXchange: All-in-one campus app for university students: marketplace, lost and found, orders from abroad.</title>
 
 <rect x="0.5" y="0.5" width="479" height="149" rx="10" fill="#151b23" stroke="#30363d"/>
 <rect x="0.5" y="18" width="3" height="22" fill="#ff7b54"/>
 <text x="20" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#e6edf3">SocialXchange</text>
 <rect x="404" y="18" width="56" height="20" rx="10" fill="rgba(255,123,84,0.14)"/>
 <text x="432" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#ff7b54">● live</text>
-<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1">Campus app for IUS students: marketplace, lost and</text>
-<text x="20" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1">found, group orders. On the App Store; Android next.</text>
+<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1">All-in-one campus app for university students:</text>
+<text x="20" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1">marketplace, lost and found, orders from abroad.</text>
 <rect x="20" y="110" width="51" height="22" rx="11" fill="none" stroke="#30363d"/><text x="45.5" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#9198a1">Swift</text>
 <rect x="77" y="110" width="71" height="22" rx="11" fill="none" stroke="#30363d"/><text x="112.5" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#9198a1">Supabase</text>
 <rect x="154" y="110" width="71" height="22" rx="11" fill="none" stroke="#30363d"/><text x="189.5" y="125" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#9198a1">Azure AD</text>

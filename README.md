@@ -5,7 +5,7 @@
 
 I build software that has to hold up outside the demo: traffic cameras that decide signal timings, receipt scanners that read a dozen scripts, study tools that cite their sources. Most of my work sits where machine learning meets a real product, and I care a lot about measuring things honestly. That means lineage-aware splits, controls that can prove me wrong, and reporting the numbers that didn't work out.
 
-My biggest projects ship through **[Rebucate](https://rebucate.com)**, a small software studio. Our campus app **SocialXchange** is live on the [App Store](https://apps.apple.com/ba/app/socialxchangee/id6764408128) for IUS students, and the Android version is on the way.
+My biggest projects ship through **[Rebucate](https://rebucate.com)**, a small software studio. **SocialXchange**, our all-in-one campus app for university students, is live on the [App Store](https://apps.apple.com/ba/app/socialxchangee/id6764408128), with Android on the way.
 
 I study Software Engineering at the International University of Sarajevo. My research on deepfake detection for South Slavic languages, **OGLEDALO**, was presented on the Research Stage of the Kiss the Future AI Summit 2026 in Sarajevo.
 
@@ -15,7 +15,7 @@ I study Software Engineering at the International University of Sarajevo. My res
 ### Flagship
 
 <p>
-<a href="https://apps.apple.com/ba/app/socialxchangee/id6764408128"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/socialxchange-dark.svg"><img src="assets/cards/socialxchange-light.svg" width="49%" alt="SocialXchange: Campus app for IUS students: marketplace, lost and found, group orders. On the App Store; Android next."></picture></a>
+<a href="https://apps.apple.com/ba/app/socialxchangee/id6764408128"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/socialxchange-dark.svg"><img src="assets/cards/socialxchange-light.svg" width="49%" alt="SocialXchange: All-in-one campus app for university students: marketplace, lost and found, orders from abroad."></picture></a>
 <a href="https://rebucate.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/rebucate-dark.svg"><img src="assets/cards/rebucate-light.svg" width="49%" alt="Rebucate: Software studio behind SocialXchange, the Komšija food-delivery app and the ATMS traffic platform."></picture></a>
 </p>
 
