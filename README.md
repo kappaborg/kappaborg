@@ -56,12 +56,12 @@ I study Software Engineering at the International University of Sarajevo. My res
 <!-- recent:start -->
 | Repository | What it is | Language | Last push |
 |---|---|---|---|
+| [`BosnianTranslation`](https://github.com/kappaborg/BosnianTranslation) | — | TypeScript | 24 Dec 2026 |
 | [`ius-fall-2026-study-pack`](https://github.com/kappaborg/ius-fall-2026-study-pack) | Study site for my Fall 2026 courses: notes, quizzes and exam prep | HTML | 26 Nov 2026 |
 | [`amr-resistance-predictor`](https://github.com/kappaborg/amr-resistance-predictor) | Interpretable ML predictor of antibiotic resistance from bacterial genomes | Python | 22 Aug 2026 |
 | [`ogledalo-site`](https://github.com/kappaborg/ogledalo-site) | Project site for OGLEDALO, a South Slavic video deepfake benchmark | HTML | 19 Aug 2026 |
 | [`ATMS`](https://github.com/kappaborg/ATMS) | Adaptive traffic management: camera detection to explainable signal timing | Python | 18 Jul 2026 |
 | [`tutoringApp`](https://github.com/kappaborg/tutoringApp) | Offline tap-to-read picture books for kids, on five platforms | Dart | 17 Jul 2026 |
-| [`toeic-master-pro`](https://github.com/kappaborg/toeic-master-pro) | Complete TOEIC Test Preparation Platform | JavaScript | 17 Jul 2026 |
 <!-- recent:end -->
 
 ## Toolbox
@@ -86,5 +86,5 @@ Code share by language across my public repositories (markup and notebooks left 
 Email [ozansmet@gmail.com](mailto:ozansmet@gmail.com) for research, collaboration or work. Bug reports and pull requests on any repo here are welcome.
 
 <!-- updated:start -->
-<sub>Repository table and language chart rebuilt daily by a GitHub Action · last run 17 Dec 2026</sub>
+<sub>Repository table and language chart rebuilt daily by a GitHub Action · last run 25 Dec 2026</sub>
 <!-- updated:end -->

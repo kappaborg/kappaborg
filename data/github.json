@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-25",
   "languages": {
+    "TypeScript": 3899405,
+    "CSS": 242852,
+    "JavaScript": 1299788,
     "HTML": 11384146,
-    "JavaScript": 1314692,
     "Python": 4045420,
     "Makefile": 15786,
     "Svelte": 124132,
-    "TypeScript": 3732482,
     "Shell": 35293,
     "Dockerfile": 22282,
-    "CSS": 239711,
     "Rust": 762,
     "Dart": 701392,
     "C++": 46396,
@@ -27,6 +27,13 @@
     "PHP": 6224
   },
   "recent": [
+    {
+      "name": "BosnianTranslation",
+      "url": "https://github.com/kappaborg/BosnianTranslation",
+      "description": null,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-24"
+    },
     {
       "name": "ius-fall-2026-study-pack",
       "url": "https://github.com/kappaborg/ius-fall-2026-study-pack",
@@ -60,13 +67,6 @@
       "url": "https://github.com/kappaborg/tutoringApp",
       "description": "Offline tap-to-read picture books for kids, on five platforms",
       "language": "Dart",
-      "pushedAt": "2026-07-17"
-    },
-    {
-      "name": "toeic-master-pro",
-      "url": "https://github.com/kappaborg/toeic-master-pro",
-      "description": "Complete TOEIC Test Preparation Platform - Professional ESL Learning Application with vocabulary, reading, grammar, test simulation, and admin dashboard",
-      "language": "JavaScript",
       "pushedAt": "2026-07-17"
     }
   ],
